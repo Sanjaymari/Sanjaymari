@@ -1,16 +1,15 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Sanjaymari/Sanjaymari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="./profile-banner.png" alt="Sanjay - Full Stack Java Developer" width="100%">
 
-Here are some ideas to get you started:
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👋 About Me
+
+I'm Sanjay, a Full Stack Java Developer passionate about
+building scalable applications and learning DevOps.
+
+### 🚀 Tech Stack
+
+Java • Spring Boot • React • Angular • Node.js • MongoDB
+Docker • Git • Linux • Nginx • CI/CD • Cloud
